@@ -33,11 +33,12 @@ This project helps students record their daily expenses, view spending, and mana
 Bennett University
 
 ## Team
-LEADER-Utkarsh Gupta(S26CSEU2030)
-MEMBER-Anansh Sharma(S26CSEU2034)
-MEMBER-Harsh(S26CSEU2055)
-MEMBER-Harman Dua(S26CSEU2027)
-MEMBER-Arnav Jain(S26CSEU2058)
+
+- **Team Leader:** Utkarsh Gupta (S26CSEU2030)
+- **Member:** Anansh Sharma (S26CSEU2034)
+- **Member:** Harsh (S26CSEU2055)
+- **Member:** Harman Dua (S26CSEU2027)
+- **Member:** Arnav Jain (S26CSEU2058)
 
 ## Team Contributions
 
