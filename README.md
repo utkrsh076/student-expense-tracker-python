@@ -38,3 +38,6 @@ MEMBER-Anansh Sharma(S26CSEU2034)
 MEMBER-Harsh(S26CSEU2055)
 MEMBER-Harman Dua(S26CSEU2027)
 MEMBER-Arnav Jain(S26CSEU2058)
+
+##Team Contributions
+Anansh Sharma: Contributed to the development and documentation of the Student Expense Tracker and Budget Manager project. Worked on understanding the project features, reviewing the Python code, and supporting project documentation.
